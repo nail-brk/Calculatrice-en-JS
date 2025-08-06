@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Calculatrice JS</title>
+  </head>
+  <body>
+    <h1>Calculatrice</h1>
+
+    <label>Nombre 1 : </label>
+    <input type="number" id="nombre1" /><br /><br />
+
+    <label>Nombre 2 : </label>
+    <input type="number" id="nombre2" /><br /><br />
+
+    <label>Opération : </label>
+    <select id="operation">
+      <option value="+">Addition (+)</option>
+      <option value="-">Soustraction (-)</option>
+      <option value="*">Multiplication (*)</option>
+      <option value="/">Division (/)</option></select
+    ><br /><br />
+
+    <button onclick="calculer()">Calculer</button>
+
+    <h2>Résultat : <span id="resultat">---</span></h2>
+
+    <script src="calc.js"></script>
+  </body>
+</html>
